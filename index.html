@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Damián - Experiencia de Barbería y Estilo Premium</title>
+    <meta name="description" content="En Barbería Damián ofrecemos cortes de autor, afeitados tradicionales y perfilado de barba en un ambiente exclusivo y lujoso. Reserva tu turno online hoy.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="header-glass">
+        <div class="container header-container">
+            <a href="#hero" class="logo" id="header-logo-link">
+                <span class="logo-gold">BARBERÍA</span>DAMIAN
+            </a>
+            
+            <nav id="navbar" class="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active" id="link-inicio">Inicio</a></li>
+                    <li><a href="#services" class="nav-link" id="link-servicios">Servicios</a></li>
+                    <li><a href="#about" class="nav-link" id="link-nosotros">Nosotros</a></li>
+                    <li><a href="#gallery" class="nav-link" id="link-galeria">Galería</a></li>
+                    <li><a href="#booking" class="nav-link btn-gold-outline" id="link-reservar-nav">Reservar Turno</a></li>
+                </ul>
+            </nav>
+            
+            <button id="mobile-nav-toggle" class="mobile-toggle" aria-label="Abrir menú de navegación">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section" style="background-image: linear-gradient(rgba(11, 11, 11, 0.8), rgba(11, 11, 11, 0.85)), url('assets/img/hero_bg.png');">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">El arte del corte clásico y moderno</span>
+                    <h1 class="hero-title">Estilo, Precisión & <br><span class="text-gold">Elegancia Masculina</span></h1>
+                    <p class="hero-description">
+                        No somos solo una barbería, somos un club privado diseñado para el hombre moderno. Vive la experiencia del cuidado premium con los mejores barberos.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#booking" class="btn-gold" id="hero-btn-book">Reservar Turno</a>
+                        <a href="#services" class="btn-secondary" id="hero-btn-services">Ver Servicios</a>
+                    </div>
+                </div>
+            </div>
+            <a href="#services" class="scroll-down" id="scroll-down-arrow" aria-label="Ir a servicios">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Años de Experiencia</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-card">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Cortes de Autor</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-card">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Clientes Satisfechos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Lo que hacemos</span>
+                    <h2 class="section-title">Nuestros Servicios Premium</h2>
+                    <div class="gold-line"></div>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-scissors service-icon"></i>
+                        </div>
+                        <h3 class="service-name">Corte de Cabello</h3>
+                        <p class="service-desc">Asesoramiento de imagen, lavado premium, corte de autor adaptado a tu estilo y acabado con productos de alta gama.</p>
+                        <div class="service-meta">
+                            <span class="service-duration"><i class="fa-regular fa-clock"></i> 40 min</span>
+                            <span class="service-price">$15</span>
+                        </div>
+                        <button class="btn-gold-card quick-book-btn" data-service="Corte de Cabello" id="btn-select-corte">Reservar</button>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-droplet service-icon"></i>
+                        </div>
+                        <h3 class="service-name">Arreglo de Barba</h3>
+                        <p class="service-desc">Diseño y perfilado con navaja, toalla caliente para abrir poros, afeitado tradicional y aplicación de aceites hidratantes.</p>
+                        <div class="service-meta">
+                            <span class="service-duration"><i class="fa-regular fa-clock"></i> 30 min</span>
+                            <span class="service-price">$10</span>
+                        </div>
+                        <button class="btn-gold-card quick-book-btn" data-service="Arreglo de Barba" id="btn-select-barba">Reservar</button>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card active-card">
+                        <div class="service-badge">El más elegido</div>
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-gem service-icon"></i>
+                        </div>
+                        <h3 class="service-name">Combo Premium</h3>
+                        <p class="service-desc">El servicio completo: corte de autor personalizado + diseño y perfilado de barba completo con ritual de toallas calientes.</p>
+                        <div class="service-meta">
+                            <span class="service-duration"><i class="fa-regular fa-clock"></i> 70 min</span>
+                            <span class="service-price">$22</span>
+                        </div>
+                        <button class="btn-gold-card quick-book-btn" data-service="Combo Premium" id="btn-select-combo">Reservar</button>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-spa service-icon"></i>
+                        </div>
+                        <h3 class="service-name">Tratamiento Facial</h3>
+                        <p class="service-desc">Limpieza profunda de rostro, exfoliación rejuvenecedora, mascarilla de carbón y masaje facial relajante.</p>
+                        <div class="service-meta">
+                            <span class="service-duration"><i class="fa-regular fa-clock"></i> 30 min</span>
+                            <span class="service-price">$12</span>
+                        </div>
+                        <button class="btn-gold-card quick-book-btn" data-service="Tratamiento Facial" id="btn-select-facial">Reservar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Barbers Section -->
+        <section id="about" class="section-padding bg-darker">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Nuestros Expertos</span>
+                    <h2 class="section-title">Conoce a los Maestros</h2>
+                    <div class="gold-line"></div>
+                </div>
+                
+                <div class="barbers-grid">
+                    <!-- Barber 1 -->
+                    <div class="barber-card">
+                        <div class="barber-img-wrapper">
+                            <img src="assets/img/barber_damian.png" alt="Damián - Maestro Barbero" class="barber-img">
+                            <div class="barber-overlay">
+                                <p class="barber-quote">"El cabello y la barba son el reflejo de la personalidad de un hombre."</p>
+                                <div class="barber-socials">
+                                    <a href="#" aria-label="Instagram de Damián"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Twitter de Damián"><i class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="barber-info">
+                            <h3 class="barber-name">Damián</h3>
+                            <span class="barber-role">Fundador & Maestro Barbero</span>
+                            <span class="barber-specialty">Especialista en estilos clásicos y tijera</span>
+                        </div>
+                    </div>
+
+                    <!-- Barber 2 -->
+                    <div class="barber-card">
+                        <div class="barber-img-wrapper">
+                            <img src="assets/img/barber_mateo.png" alt="Mateo - Especialista en Fade" class="barber-img">
+                            <div class="barber-overlay">
+                                <p class="barber-quote">"Buscamos la perfección geométrica en cada degradado que realizamos."</p>
+                                <div class="barber-socials">
+                                    <a href="#" aria-label="Instagram de Mateo"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Twitter de Mateo"><i class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="barber-info">
+                            <h3 class="barber-name">Mateo</h3>
+                            <span class="barber-role">Barbero Urbano</span>
+                            <span class="barber-specialty">Experto en Fade, degradados y líneas de diseño</span>
+                        </div>
+                    </div>
+
+                    <!-- Barber 3 -->
+                    <div class="barber-card">
+                        <div class="barber-img-wrapper">
+                            <img src="assets/img/barber_lucas.png" alt="Lucas - Especialista en Afeitados" class="barber-img">
+                            <div class="barber-overlay">
+                                <p class="barber-quote">"El afeitado tradicional con navaja es un ritual sagrado de relajación."</p>
+                                <div class="barber-socials">
+                                    <a href="#" aria-label="Instagram de Lucas"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Twitter de Lucas"><i class="fa-brands fa-x-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="barber-info">
+                            <h3 class="barber-name">Lucas</h3>
+                            <span class="barber-role">Maestro del Afeitado</span>
+                            <span class="barber-specialty">Experto en afeitado a navaja y toalla caliente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Nuestro Portafolio</span>
+                    <h2 class="section-title">Galería de Cortes y Estilo</h2>
+                    <div class="gold-line"></div>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item glass-card">
+                        <img src="assets/img/cut_fade.png" alt="Degradado moderno" class="gallery-img">
+                        <div class="gallery-hover-info">
+                            <h4>Fade Moderno</h4>
+                            <p>Degradado limpio con acabado texturizado</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/img/cut_beard.png" alt="Perfilado de barba premium" class="gallery-img">
+                        <div class="gallery-hover-info">
+                            <h4>Perfilado de Barba</h4>
+                            <p>Ritual premium con navaja y aceites esenciales</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/img/cut_classic.png" alt="Corte clásico caballero" class="gallery-img">
+                        <div class="gallery-hover-info">
+                            <h4>Corte Clásico Pompadour</h4>
+                            <p>Peinado tradicional con acabado de cera mate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section (Interactive Widget) -->
+        <section id="booking" class="section-padding bg-darker">
+            <div class="container">
+                <div class="booking-wrapper glass-card">
+                    <div class="booking-info-panel">
+                        <span class="booking-tag">Agendar Turno</span>
+                        <h2 class="booking-title">Reserva tu Experiencia</h2>
+                        <p class="booking-desc">
+                            Elige tus opciones preferidas en nuestro agendador dinámico. Al finalizar, confirmaremos tu cita contigo vía WhatsApp con un solo clic.
+                        </p>
+                        <div class="booking-features">
+                            <div class="feature-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Elige tu barbero favorito</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Visualiza horarios en tiempo real</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fa-solid fa-circle-check"></i>
+                                <span>Sin pagos adelantados</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step-by-Step Booking Form -->
+                    <div class="booking-form-panel">
+                        <!-- Progress indicator -->
+                        <div class="booking-steps-indicator">
+                            <div class="step-dot active" data-step="1">1</div>
+                            <div class="step-line"></div>
+                            <div class="step-dot" data-step="2">2</div>
+                            <div class="step-line"></div>
+                            <div class="step-dot" data-step="3">3</div>
+                            <div class="step-line"></div>
+                            <div class="step-dot" data-step="4">4</div>
+                        </div>
+
+                        <!-- Step 1: Services -->
+                        <div class="booking-step-content active" id="step-content-1">
+                            <h4 class="step-heading">Paso 1: Selecciona el Servicio</h4>
+                            <div class="booking-options-list">
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-service" value="Corte de Cabello" data-price="15" checked>
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Corte de Cabello</span>
+                                            <span class="option-meta"><i class="fa-regular fa-clock"></i> 40 min</span>
+                                        </div>
+                                        <span class="option-price">$15</span>
+                                    </div>
+                                </label>
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-service" value="Arreglo de Barba" data-price="10">
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Arreglo de Barba</span>
+                                            <span class="option-meta"><i class="fa-regular fa-clock"></i> 30 min</span>
+                                        </div>
+                                        <span class="option-price">$10</span>
+                                    </div>
+                                </label>
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-service" value="Combo Premium" data-price="22">
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Combo Premium (Corte + Barba)</span>
+                                            <span class="option-meta"><i class="fa-regular fa-clock"></i> 70 min</span>
+                                        </div>
+                                        <span class="option-price">$22</span>
+                                    </div>
+                                </label>
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-service" value="Tratamiento Facial" data-price="12">
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Tratamiento Facial</span>
+                                            <span class="option-meta"><i class="fa-regular fa-clock"></i> 30 min</span>
+                                        </div>
+                                        <span class="option-price">$12</span>
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="step-actions">
+                                <span></span>
+                                <button type="button" class="btn-gold next-step-btn" id="next-to-step-2">Siguiente <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Barbers -->
+                        <div class="booking-step-content" id="step-content-2">
+                            <h4 class="step-heading">Paso 2: Selecciona al Barbero</h4>
+                            <div class="booking-options-list">
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-barber" value="Damián" checked>
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Damián</span>
+                                            <span class="option-sub">Fundador & Maestro Barbero</span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-barber" value="Mateo">
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Mateo</span>
+                                            <span class="option-sub">Fade & Estilo Urbano</span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-barber" value="Lucas">
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Lucas</span>
+                                            <span class="option-sub">Afeitado Clásico</span>
+                                        </div>
+                                    </div>
+                                </label>
+                                <label class="booking-option-card">
+                                    <input type="radio" name="booking-barber" value="Cualquiera">
+                                    <div class="option-card-content">
+                                        <div class="option-details">
+                                            <span class="option-title">Cualquier Barbero</span>
+                                            <span class="option-sub">Asignar según disponibilidad</span>
+                                        </div>
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="step-actions">
+                                <button type="button" class="btn-secondary prev-step-btn" id="prev-to-step-1"><i class="fa-solid fa-arrow-left"></i> Atrás</button>
+                                <button type="button" class="btn-gold next-step-btn" id="next-to-step-3">Siguiente <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Date and Time -->
+                        <div class="booking-step-content" id="step-content-3">
+                            <h4 class="step-heading">Paso 3: Selecciona Fecha y Hora</h4>
+                            
+                            <div class="calendar-wrapper">
+                                <div class="calendar-header-widget">
+                                    <button type="button" id="prev-month-btn" class="calendar-arrow" aria-label="Mes anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                                    <span id="calendar-month-year" class="month-title">Junio 2026</span>
+                                    <button type="button" id="next-month-btn" class="calendar-arrow" aria-label="Mes siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+                                </div>
+                                <div class="calendar-weekdays">
+                                    <div>Dom</div>
+                                    <div>Lun</div>
+                                    <div>Mar</div>
+                                    <div>Mie</div>
+                                    <div>Jue</div>
+                                    <div>Vie</div>
+                                    <div>Sab</div>
+                                </div>
+                                <div id="calendar-days" class="calendar-days-grid">
+                                    <!-- Dynamic Days -->
+                                </div>
+                            </div>
+
+                            <div class="time-slots-wrapper">
+                                <span class="slots-heading">Horas Disponibles</span>
+                                <div id="time-slots-grid" class="time-slots-grid">
+                                    <!-- Dynamic Time Slots -->
+                                    <span class="no-date-selected">Selecciona un día del calendario para ver horarios.</span>
+                                </div>
+                            </div>
+
+                            <div class="step-actions">
+                                <button type="button" class="btn-secondary prev-step-btn" id="prev-to-step-2"><i class="fa-solid fa-arrow-left"></i> Atrás</button>
+                                <button type="button" class="btn-gold next-step-btn" id="next-to-step-4" disabled>Siguiente <i class="fa-solid fa-arrow-right"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Contact and Submit -->
+                        <div class="booking-step-content" id="step-content-4">
+                            <h4 class="step-heading">Paso 4: Datos de Contacto</h4>
+                            
+                            <div class="booking-summary-box glass-card">
+                                <h5>Detalles del Turno</h5>
+                                <div class="summary-details">
+                                    <p><strong>Servicio:</strong> <span id="summary-service">Corte de Cabello</span> (<span id="summary-price">$15</span>)</p>
+                                    <p><strong>Barbero:</strong> <span id="summary-barber">Damián</span></p>
+                                    <p><strong>Fecha:</strong> <span id="summary-date">Jueves, 18 de Junio</span></p>
+                                    <p><strong>Hora:</strong> <span id="summary-time">10:00 AM</span></p>
+                                </div>
+                            </div>
+
+                            <form id="booking-contact-form" class="contact-form-widget">
+                                <div class="form-group">
+                                    <label for="booking-name">Nombre Completo</label>
+                                    <input type="text" id="booking-name" required placeholder="Ingresa tu nombre y apellido" autocomplete="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-phone">Número de Teléfono</label>
+                                    <input type="tel" id="booking-phone" required placeholder="Ej: +54 9 11 1234 5678" autocomplete="tel">
+                                </div>
+                                <p class="form-disclaimer">
+                                    * Tu reserva se agendará localmente y te redirigiremos a WhatsApp para enviar la confirmación final a nuestro sistema.
+                                </p>
+                            </form>
+
+                            <div class="step-actions">
+                                <button type="button" class="btn-secondary prev-step-btn" id="prev-to-step-3"><i class="fa-solid fa-arrow-left"></i> Atrás</button>
+                                <button type="button" class="btn-gold" id="btn-submit-booking">Confirmar y Enviar <i class="fa-brands fa-whatsapp"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Step 5: Success animation screen -->
+                        <div class="booking-step-content" id="step-content-5">
+                            <div class="success-screen">
+                                <div class="success-icon-wrapper">
+                                    <i class="fa-solid fa-circle-check success-check-icon"></i>
+                                </div>
+                                <h4>¡Turno Pre-agendado con Éxito!</h4>
+                                <p>Haz clic en el siguiente botón para enviar los datos de tu turno a nuestro WhatsApp y confirmar definitivamente la cita.</p>
+                                <a href="#" target="_blank" class="btn-whatsapp" id="btn-whatsapp-confirm">
+                                    <i class="fa-brands fa-whatsapp"></i> Enviar WhatsApp
+                                </a>
+                                <button type="button" class="btn-secondary" id="btn-reset-booking" style="margin-top: 1.5rem;">Reservar otro turno</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Dónde encontrarnos</span>
+                    <h2 class="section-title">Ubicación y Contacto</h2>
+                    <div class="gold-line"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-panel">
+                        <div class="contact-card-item glass-card">
+                            <i class="fa-solid fa-location-dot contact-icon"></i>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Av. del Libertador 1200, Palermo, CABA</p>
+                            </div>
+                        </div>
+                        <div class="contact-card-item glass-card">
+                            <i class="fa-solid fa-phone contact-icon"></i>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+54 9 11 9876-5432</p>
+                            </div>
+                        </div>
+                        <div class="contact-card-item glass-card">
+                            <i class="fa-solid fa-clock contact-icon"></i>
+                            <div>
+                                <h4>Horarios</h4>
+                                <p>Lunes a Sábado: 10:00 AM - 8:00 PM</p>
+                                <p>Domingo: Cerrado</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Frame -->
+                    <div class="map-container glass-card">
+                        <!-- Dark theme customized google maps iframe placeholder -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.975791223933!2d-58.41162812426034!3d-34.57945037286392!2m3!1f0!2f0!3f0!3m2!1i1024!2i769!4f13.1!3m3!1m2!1s0x95bcb57f95180f97%3A0x81ee852ef72f4ee8!2sAv.%20del%20Libertador%201200%2C%20C1425%20CABA!5e0!3m2!1ses!2sar!4v1718739000000!5m2!1ses!2sar" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade" 
+                            title="Ubicación de Barbería Damián en Palermo"
+                            id="google-map-iframe">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <span class="logo-gold">BARBERÍA</span>DAMIAN
+                <p class="footer-tagline">El corte que define tu carácter.</p>
+            </div>
+            
+            <div class="footer-social-links">
+                <a href="#" aria-label="Visitar nuestro perfil de Instagram" id="social-instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Visitar nuestro perfil de Facebook" id="social-facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Visitar nuestro canal de YouTube" id="social-youtube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>&copy; 2026 Barbería Damián. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
